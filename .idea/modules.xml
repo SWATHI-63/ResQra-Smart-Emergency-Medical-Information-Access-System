@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/resqra_smart_emergency_medical_information_access_system.iml" filepath="$PROJECT_DIR$/resqra_smart_emergency_medical_information_access_system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/resqra_smart_emergency_medical_information_access_system_android.iml" filepath="$PROJECT_DIR$/android/resqra_smart_emergency_medical_information_access_system_android.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,4 @@
+# dependencies:
+  flutter:
+    sdk: flutter
+  qr_flutter: ^4.1.0
